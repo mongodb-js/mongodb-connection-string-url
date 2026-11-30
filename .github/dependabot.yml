@@ -17,13 +17,11 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
-      - dependency-name: "@types/node"
-        versions: [">=24.0.0"]
+      # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7825, NODE-7819).
+      - dependency-name: "eslint"
+        versions: [">=10.0.0"]
     groups:
       prod-dependencies:
         dependency-type: "production"

@@ -6,7 +6,10 @@
 version: 2
 updates:
   - package-ecosystem: "github-actions" # See documentation for possible values
-    directory: "/" # Location of package manifests
+    # the composite action in .github/actions/setup is not covered by "/"
+    directories:
+      - "/"
+      - "/.github/actions/setup"
     schedule:
       interval: "monthly"
   - package-ecosystem: "npm" # See documentation for possible values

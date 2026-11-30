@@ -14,13 +14,8 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
-      - dependency-name: "@types/node"
-        versions: [">=24.0.0"]
     groups:
       prod-dependencies:
         dependency-type: "production"

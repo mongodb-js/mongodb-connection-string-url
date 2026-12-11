@@ -68,7 +68,7 @@
     "whatwg-url": "^15.0.1"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.24.0"
   },
   "tsd": {
     "directory": "test/types",

@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [8.0.0-alpha](https://github.com/mongodb-js/mongodb-connection-string-url/compare/v7.0.3...v8.0.0-alpha) (2026-12-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* **NODE-7710:** require Node.js 22.24.0 or later ([#158](https://github.com/mongodb-js/mongodb-connection-string-url/issues/158))
+
+### Features
+
+* **NODE-7710:** require Node.js 22.24.0 or later ([#158](https://github.com/mongodb-js/mongodb-connection-string-url/issues/158)) ([a15367d](https://github.com/mongodb-js/mongodb-connection-string-url/commit/a15367d470a462f582212673a665f7261cba354b))
+
 ## [7.0.3](https://github.com/mongodb-js/mongodb-connection-string-url/compare/v7.0.2...v7.0.3) (2026-11-16)
 
 

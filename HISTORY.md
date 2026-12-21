@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [8.0.0](https://github.com/mongodb-js/mongodb-connection-string-url/compare/v8.0.0-alpha...v8.0.0) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* prepare for 8.0 release ([#162](https://github.com/mongodb-js/mongodb-connection-string-url/issues/162)) ([cd10890](https://github.com/mongodb-js/mongodb-connection-string-url/commit/cd1089020839af60d3ed17f277361a22a371abf7))
+
 ## [8.0.0-alpha](https://github.com/mongodb-js/mongodb-connection-string-url/compare/v7.0.3...v8.0.0-alpha) (2026-12-16)
 
 
